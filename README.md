@@ -1,0 +1,1 @@
+# gls-adfurikunsdk-react-native-manual
