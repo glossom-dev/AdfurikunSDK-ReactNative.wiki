@@ -35,7 +35,7 @@
 
 ## 手動ダウンロードして導入する方法
 
-1. [アドフリくん管理画面](https://adfurikun.jp/adfurikun/download)からアドフリくんReactNativeSDKをダウンロードして解凍し、アプリディレクトリ内に移します。
+1. [アドフリくん管理画面](https://adfurikun.jp/adfurikun/download)からアドフリくんReactNativeSDKをダウンロードして、拡張子を「zip」→「tgz」に変更します。
 
 2. 以下コマンドを実行してアドフリくんAdfurikunSdkをアプリに導入します。
 
