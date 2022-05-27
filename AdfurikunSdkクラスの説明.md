@@ -1,27 +1,6 @@
 # AdfurikunSdk
 
 ```typescript
-setUserGender(gender: AdfurikunUserGender)
-```
-パラメータ | 説明
-:--- | :---
-`other` | その他
-`male` | 男性
-`female` | 女性
-
-アプリユーザーの性別を設定します。
-
----
-
-```typescript
-setUserAge(age: number)
-```
-
-アプリユーザーの年齢を設定します。
-
----
-
-```typescript
 setSoundState(state: boolean)
 ```
 パラメータ | 説明
