@@ -41,7 +41,7 @@ native.current?.loadAd();
 
 ## Native 広告の表示
 
-Banner 広告を表示したい時点で以下の形で`playAd`関数を呼び出して下さい
+Native 広告を表示したい時点で以下の形で`playAd`関数を呼び出して下さい
 
 ```typescript
 native.current?.playAd();
