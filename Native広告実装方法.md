@@ -6,7 +6,7 @@ SDK の導入がまだの場合は、以下の手順で導入頂く必要があ�
 
 - [[SDKの導入]]
 
-## アドフリくんリ Native 広告のインポート
+## アドフリくん Native 広告のインポート
 
 ```typescript
 import { AdfurikunNative } from "react-native-adfurikunsdk";
@@ -14,7 +14,7 @@ import { AdfurikunNative } from "react-native-adfurikunsdk";
 
 ## Native 広告を利用するやり方
 
-`AdfurikunNative`タグで View の中利用可能になります。<br>
+`AdfurikunNative`タグで View の中で利用可能になります。<br>
 
 ```typescript
 <AdfurikunNative appId="abcdxyz1234" width={320} height={180} />
@@ -37,11 +37,11 @@ Native 広告をロードするために`ref`を利用してまず対象にな�
 native.current?.loadAd();
 ```
 
-の形で`loadAd`関数を読んで下さい
+の形で`loadAd`関数を呼び出して下さい
 
 ## Native 広告の表示
 
-Native 広告を表示したい時点で以下の形で`playAd`関数を読んで下さい
+Banner 広告を表示したい時点で以下の形で`playAd`関数を呼び出して下さい
 
 ```typescript
 native.current?.playAd();

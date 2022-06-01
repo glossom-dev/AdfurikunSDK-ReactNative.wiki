@@ -6,7 +6,7 @@ SDK の導入がまだの場合は、以下の手順で導入頂く必要があ�
 
 - [[SDKの導入]]
 
-## アドフリくんリ Banner 広告のインポート
+## アドフリくん Banner 広告のインポート
 
 ```typescript
 import { AdfurikunBanner } from "react-native-adfurikunsdk";
@@ -14,7 +14,7 @@ import { AdfurikunBanner } from "react-native-adfurikunsdk";
 
 ## Banner 広告を利用するやり方
 
-`AdfurikunBanner`タグで View の中利用可能になります。<br>
+`AdfurikunRectangle`タグで View の中で利用可能になります。<br>
 
 ```typescript
 <AdfurikunBanner appId="abcdxyz1234" />
@@ -37,11 +37,11 @@ Banner 広告をロードするために`ref`を利用してまず対象にな�
 Banner.current?.loadAd();
 ```
 
-の形で`loadAd`関数を読んで下さい
+の形で`loadAd`関数を呼び出して下さい
 
 ## Banner 広告の表示
 
-Banner 広告を表示したい時点で以下の形で`playAd`関数を読んで下さい
+Banner 広告を表示したい時点で以下の形で`playAd`関数を呼び出して下さい
 
 ```typescript
 Banner.current?.playAd();
