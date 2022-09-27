@@ -32,6 +32,8 @@
       ```
       import { AdfurikunSdk } from 'react-native-adfurikunsdk';
       ```
+      
+4. Defaultではアドフリくんがサポートする全アドネットワークSDKが設置されるようになっています。もし、設置されるアドネットワークSDKを選択する場合には、`node_modules/react-native-adfurikunsdk/react-native-adfurikunsdk.podspec`ファイルの中身からいらないアドネットワーク項目を消してください。
 
 ## 手動ダウンロードして導入する方法
 
