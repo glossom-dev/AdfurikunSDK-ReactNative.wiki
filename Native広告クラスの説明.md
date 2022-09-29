@@ -24,4 +24,5 @@
 | 関数名 | 説明                    |
 | :----- | :---------------------- |
 | loadAd | native 広告をロードする |
+| loadAdWithTimeout | native 広告をロードする |
 | playAd | native 広告を表示する   |
