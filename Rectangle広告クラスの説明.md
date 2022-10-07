@@ -22,4 +22,5 @@
 | 関数名 | 説明                       |
 | :----- | :------------------------- |
 | loadAd | Rectangle 広告をロードする |
+| loadAdWithTimeout | native 広告をロードする |
 | playAd | Rectangle 広告を表示する   |
