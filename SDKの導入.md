@@ -1,5 +1,14 @@
-## npmjsから導入する方法
-※. [npmjs](https://www.npmjs.com/package/react-native-adfurikunsdk)から導入する方法は全てのアドネットワークが導入されます。
+# SDKの導入について
+
+React Native環境のアドフリくんSDKを導入するには、アドフリくん Native SDKと React Native Plugin SDKの2つを導入する必要があります。<br>
+
+Native SDKはiOSとAndroidそれぞれあり、アドフリくんが提供する全ての機能が実装されているものです。<br>
+React Native Plugin SDKはNative SDKをReact Native開発環境に合わせるもので、アドフリくんの機能をReact Nativeでも使えるようにしています。<br><br>
+
+## Plugin SDKの導入方法
+
+### npmjsから導入する方法
+
 1. 以下コマンドを実行してアドフリくんAdfurikunSdkをアプリに導入します。
 
       ```
@@ -33,9 +42,7 @@
       import { AdfurikunSdk } from 'react-native-adfurikunsdk';
       ```
       
-4. Defaultではアドフリくんがサポートする全アドネットワークSDKが設置されるようになっています。もし、設置されるアドネットワークSDKを選択する場合には、`node_modules/react-native-adfurikunsdk/react-native-adfurikunsdk.podspec`ファイルの中身からいらないアドネットワーク項目を消してください。
-
-## 手動ダウンロードして導入する方法
+### 手動ダウンロードして導入する方法
 
 1. [アドフリくん管理画面](https://adfurikun.jp/adfurikun/download)からアドフリくんReactNativeSDKをダウンロードして、拡張子を「zip」→「tgz」に変更します。
 
@@ -71,3 +78,30 @@
       ```
       import { AdfurikunSdk } from 'react-native-adfurikunsdk';
       ```
+      
+## Native SDKの導入方法
+
+Native SDKはCocoaPodsとMavenを使って導入ができます。
+
+### iOS
+
+アプリケーションで管理しているPodfileを使ってアドフリくん iOS SDKを導入します。
+
+```
+  pod 'AdfurikunSDK-iOS'
+```
+
+CocoaPodsで導入する方法については[こちら](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/CocoaPodsを利用する場合)の内容に詳しく書いてあります。<br>
+特定バージョンを導入するとか、アプリケーションに導入するアドネットワークのみ導入するなど開発環境に合わせて導入をしてください。
+
+CocoaPodsを利用しない場合には、[手動で追加する](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/手動で追加する場合)方法もありますので確認してください。
+
+### Android
+
+アドフリくん Android SDKの導入はGradleを使います。
+
+導入については[こちら](https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/SDKの組み込み)の内容を参考してください。
+
+また、アドフリくんSDKのバージョンに合わせた各アドネットワークの情報は[バージョンによる情報](https://github.com/glossom-dev/AdfurikunSDK-Android/tree/master)にもありますので、アプリケーションのGradleファイルに書いてください。
+      
+      
