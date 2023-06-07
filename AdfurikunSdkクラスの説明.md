@@ -26,18 +26,6 @@ setTestMode(isTestMode: boolean)
 ---
 
 ```typescript
-setUserConsent(hasUserConsent: boolean)
-```
-パラメータ | 説明
-:--- | :---
-`true` | 同意する
-`false` | 同意しない
-
-アプリユーザーのGDPR同意をを設定します。
-
----
-
-```typescript
 setRegion(region: AdfurikunOptionsRegion)
 ```
 パラメータ | 説明

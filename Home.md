@@ -36,6 +36,7 @@
 ### その他
 
 - [[SDK更新]]
+- [[Privacy設定について]]
 - iOS その他
   - [※【重要】iOS14 対応について](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/iOS14対応について)
   - [iOS アプリ申請時の注意点](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/アプリ申請時の注意点)
