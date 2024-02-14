@@ -20,8 +20,20 @@ setTestMode(isTestMode: boolean)
 `ture` | テストモード
 `false` | 本番モード
 
-広告をテストモードで配信するかを設定します。アプリをリリースする時は`false`にして下さい。<br>
+広告をテストモードで配信するかを設定します。アプリをリリースする時はfalseにして下さい。<br>
 アドネットワークによって動作が異なります。詳細は<a href="https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/テストモード#テストモードで可能な機能">iOS</a>、<a href="https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/テストモード#テストモードで可能な機能">Android</a>のドキュメントを参照ください。
+
+---
+
+```typescript
+setDebugMode(isDebugMode: boolean)
+```
+パラメータ | 説明
+:--- | :---
+`ture` | ON
+`false` | OFF
+
+アドフリくんSDKのDebug Logを出力するかを設定します。
 
 ---
 
@@ -46,3 +58,11 @@ outputDetailedLog()
 ```
 
 詳細なデバッグログを出力します。(iOSのみ)
+
+---
+
+```dart
+version(): Promise<string>
+```
+
+アドフリくんSDKのバージョン情報を返します。
