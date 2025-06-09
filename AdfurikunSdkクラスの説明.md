@@ -8,7 +8,7 @@ setSoundState(state: boolean)
 `ture` | 音声有り
 `false` | 音声無し
 
-広告音コントロール可能なアドネットワーク([iOS](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/広告音コントロール可能なアドネットワーク)[Android](https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/広告音コントロール可能なアドネットワーク))の広告の、音声出力の設定を行います。<br>
+広告音コントロール可能なアドネットワーク(<a href="https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/広告音コントロール可能なアドネットワーク">iOS</a>, <a href="https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/広告音コントロール可能なアドネットワーク">Android</a>)の広告の、音声出力の設定を行います。<br>
 デフォルトの設定は以下の通りです。
 - リワード広告：音声有り
 - インタースティシャル広告：音声有り
