@@ -3,15 +3,16 @@
 アドフリくんでは、アプリケーションのアクションをEventとして送信して、KPI分析のデータとして活用することができます。下記の機能についての詳細内容はお問い合わせください。
 
 ## Method説明
-```typescript
-AdfurikunEventSender Class
+特定のタイミングで`AdfurikunEventSender`クラスの`sendApplicationLog`関数を呼び出す事で、KPI 分析用のイベントを送信します。
 
+```typescript
 static sendApplicationLog(log: string, appId: string)
 ```
 
-AdfurikunEventSenderクラスのStatic Methodとして**sendApplicationLog**という関数があります。log引数にアプリケーションのアクション文字列をパラメータとして渡すとアドフリくんSDKはKPI分析用のEventを送信します。
-
-log引数に渡す文字列は以下の例をご参考ください。
+|パラメータ|説明|
+| :--: | :-- |
+|`log`|アプリケーションアクション文字列（下記の表を参照）|
+|`appId`|広告枠ID|
 
 ### アプリケーションアクション文字列の例
 
@@ -50,17 +51,46 @@ log引数に渡す文字列は以下の例をご参考ください。
 
 ## 再生時の追加情報送信
 
-  再生情報の中にアプリケーションのユーザ情報など追加情報を設定することでKPI分析を行う際により正確・多様な分析ができるようになります。
-  再生関数のCustom Parameterという引数を使って追加情報送信ができます。
+動画リワード広告の再生時に、`AdfurikunReward`クラス（インタースティシャル広告の場合は`AdfurikunInterstitial`）の
+`play`関数の代わりに`playWithCustomParams`関数を使用することで、アドフリくんのサーバーに追加情報を送信することができます。<br>
+これにより、KPI分析を行う際により正確・多様な分析ができるようになります。
+
+  ```typescript
+    play(customParams?: Map<string, string>)
+  ```
+
+  ### Sample Code
 
   ```typescript
     const customParam = new Map([["user_hash", "abcdef"]]);
     reward.play(customParam);
   ```
 
-  Custom ParameterはMapタイプでキーは別途決められたものはありませんので、実装の前にGlossomの担当者とご相談下さい。また、よく使われるキーは下記になります。
+`customParams` は Map タイプですが、特に予め決められたキーは存在しません。<br>
+実装の前にアドフリくんの担当者とご相談下さい。<br>
+また、よく使われるキーは下記になります。
 
-  |キー|説明|
-  | :--: | :-- |
-  |user_hash|アプリケーションに登録されているユーザID、またはそれに相当するHash値|
+|キー|説明|
+| :--: | :-- |
+|"user_hash"|アプリケーションに登録されているユーザID、またはそれに相当するHash値|
 
+## DAUの計測
+
+アプリケーション起動時に`AdfurikunSdk`クラスの`logApplicationLaunched`関数を呼び出す事で、より正確なDAUを計測できます。
+
+  ```typescript
+    static logApplicationLaunched(appIds: Array<string>, userId?: string)
+  ```
+
+|パラメータ|説明|
+| :--: | :-- |
+|`appIds`|DAUを計測する全ての広告枠IDを含む配列|
+|`userId`|アプリケーション側で発行する、ユーザーを一意に識別するID。<br>`null`を指定した場合は、アドフリくんSDK側で自動的に発行されるIDが使用されます|
+
+### Sample Code
+
+  ```typescript
+    let appIds: Array<string> = ["広告枠1","広告枠2","広告枠3"];
+    let userId = "test_user_id"
+    AdfurikunSdk.logApplicationLaunched(appIds, userId);
+  ```

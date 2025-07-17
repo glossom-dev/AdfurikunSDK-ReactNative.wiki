@@ -1,17 +1,17 @@
 # SDKの導入について
 
-React Native環境のアドフリくんSDKを導入するには、アドフリくん Native SDKと React Native Plugin SDKの2つを導入する必要があります。<br>
+React Native環境のアドフリくんSDKを導入するには、アドフリくん Native SDKと React Native SDKの2つを導入する必要があります。<br>
 
-React Native 開発環境にアドフリくんSDKを導入するには、「Native SDK」と「Plugin SDK」の2つを導入する必要があります。<br>
+React Native 開発環境にアドフリくんSDKを導入するには、「Native SDK」と「React Native SDK」の2つを導入する必要があります。<br>
 
 Native SDK は iOS と Android それぞれに存在し、アドフリくんが提供する全ての機能が実装されています。<br>
-Plugin SDK は Native SDK を React Native 開発環境に適合させます。これにより、アドフリくんの機能を React Native でも使用可能になります。
+React Native SDK は Native SDK を React Native 開発環境に適合させます。これにより、アドフリくんの機能を React Native でも使用可能になります。
 
-## Plugin SDKの導入方法
+## React Native SDKの導入方法
 
 ### npmjsから導入する方法
 
-1. 以下コマンドを実行して Plugin SDK をアプリに導入します。
+1. 以下コマンドを実行して React Native SDK をアプリに導入します。
 
       ```
       $ npm install react-native-adfurikunsdk
@@ -46,12 +46,12 @@ Plugin SDK は Native SDK を React Native 開発環境に適合させます。�
       
 ### 手動ダウンロードして導入する方法
 
-1. [アドフリくん管理画面](https://adfurikun.jp/adfurikun/download)からアドフリくんReactNativeSDKをダウンロードして、拡張子を「zip」→「tgz」に変更します。
+1. [アドフリくん管理画面](https://adfurikun.jp/adfurikun/download)からアドフリくんReact Native SDK(`adfurikunSDK_ReactNative_moviereward_{バージョン番号}.zip`)をダウンロードして、拡張子を「zip」→「tgz」に変更します。
 
-2. 以下コマンドを実行して Plugin SDK をアプリに導入します。
+2. 以下コマンドを実行して React Native SDKをアプリに導入します。
 
       ```
-      $ npm install ダウンロードしたReactNativeSDKファイルパス
+      $ npm install ダウンロードしたReact Native SDKのファイルパス
       ```
 
 3. iOSの場合、AdMobを使用する為 ios/Runner/Info.plist に以下の値を設定する必要があります。[参考](https://developers.google.com/admob/ios/quick-start?hl=ja#update_your_infoplist)

@@ -1,4 +1,4 @@
-## Plugin SDKの更新
+## React Native SDKの更新
 
 ### npmjsから導入した場合
 
@@ -11,6 +11,6 @@
 
 ## Native SDKの更新
 
-Plugin SDKだけではアドフリくんは正常に動作しません。Plugin SDKを新たに導入した時、更新した時、Native SDKで更新があった時にはNative SDKの更新が必要です。
+React Native SDKだけではアドフリくんは正常に動作しません。React Native SDKを新たに導入した時、更新した時、Native SDKで更新があった時にはNative SDKの更新が必要です。
 
 更新については[SDKの導入](SDKの導入)の方に詳細内容がありますので参考してください。
