@@ -25,7 +25,7 @@ React Native SDK は Native SDK を React Native 開発環境に適合させま�
 
 
 3. アプリのコードに以下インポート文を追加し、ビルドします。成功するとSDKが正常に導入されています。<br>
- - リワード広告
+ - 動画リワード広告
       ```
       import { 
          AdfurikunReward, 
@@ -62,7 +62,7 @@ React Native SDK は Native SDK を React Native 開発環境に適合させま�
 
 
 4. アプリのコードに以下インポート文を追加し、ビルドします。成功するとSDKが正常に導入されています。<br>
- - リワード広告
+ - 動画リワード広告
       ```
       import { 
          AdfurikunReward, 
@@ -83,9 +83,46 @@ React Native SDK は Native SDK を React Native 開発環境に適合させま�
       
 ## Native SDKの導入方法
 
-Native SDKはCocoaPodsとMavenを使って導入ができます。
+Native SDKはiOSはSwift Package Manager(SPM)またはCocoaPods、AndroidはMavenを使って導入ができます。
 
 ### iOS
+
+アドフリくん iOS SDKは、Swift Package Manager(SPM)またはCocoaPodsを使って導入できます。<br>
+
+<details open>
+<summary><u><b>SPMを使う場合（React Native SDK 2.2.0以上、React Native 0.87以上）</b></u></summary>
+
+> [!NOTE]
+> SPMでの導入にはReact Native 0.87以上が必要です。React Native 0.80〜0.86の場合は、[CocoaPodsを使う場合](#ios)の手順で導入してください。
+
+React Native 0.87のSPMサポートを使って、アプリケーションのXcodeプロジェクト（`ios/{アプリ名}.xcodeproj`）にアドフリくん iOS SDKを導入します。<br>
+React Native SDKは `npx react-native spm` の実行時に自動で連携（autolink）されます。React Native側のSPMの設定については、React Nativeのドキュメントを参照してください。
+
+```
+  https://github.com/glossom-dev/Adfurikun-SPM-Core
+```
+
+SPMで導入する方法については[こちら](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/アドフリくんSDKの導入#swift-package-managerを使う場合)の内容に詳しく書いてあります。<br>
+アプリケーションに導入するアドネットワークのみ導入するなど開発環境に合わせて導入をしてください。**Dependency Rule** には **[Up to Next Major Version]** を選択することをおすすめします。<br>
+↓アドフリくん iOS SDK 4.5.0verを導入する際は以下のようになります。
+```
+  https://github.com/glossom-dev/Adfurikun-SPM-Afio      : 4.5.0
+  https://github.com/glossom-dev/Adfurikun-SPM-AppLovin  : 4.5.0
+  https://github.com/glossom-dev/Adfurikun-SPM-Five      : 4.5.0
+  https://github.com/glossom-dev/Adfurikun-SPM-Fyber     : 4.5.0
+  https://github.com/glossom-dev/Adfurikun-SPM-InMobi    : 4.5.0
+  https://github.com/glossom-dev/Adfurikun-SPM-Maio      : 4.5.0
+  https://github.com/glossom-dev/Adfurikun-SPM-Mintegral : 4.5.0
+  https://github.com/glossom-dev/Adfurikun-SPM-Pangle    : 4.5.0
+  https://github.com/glossom-dev/Adfurikun-SPM-UnityAds  : 4.5.0
+  https://github.com/glossom-dev/Adfurikun-SPM-Vungle    : 4.5.0
+  https://github.com/glossom-dev/Adfurikun-SPM-AdMob     : 4.5.0
+```
+
+</details>
+
+<details>
+<summary><u><b>CocoaPodsを使う場合</b></u></summary>
 
 アプリケーションで管理しているPodfileを使ってアドフリくん iOS SDKを導入します。
 
@@ -112,6 +149,8 @@ CocoaPodsで導入する方法については[こちら](https://github.com/glos
 ```
 
 CocoaPodsを利用しない場合には、[手動で追加する](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/アドフリくんSDKの導入#手動で追加する場合)方法もありますので確認してください。
+
+</details>
 
 ### Android
 
@@ -158,6 +197,6 @@ Android版の Native SDK の導入には Gradle を使用します。<br>
  ```
 
 #### ProGuard の設定
-アプリ側で ProGuard を使用する場合、[こちら](https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/アドフリくんSDKの導入)のページの「5. ProGuardの設定」を参考にしてください。
+アプリ側で ProGuard を使用する場合、[こちら](https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/ProGuardの設定)のページを参考にしてください。
       
       

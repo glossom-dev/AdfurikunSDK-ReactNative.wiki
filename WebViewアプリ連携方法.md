@@ -74,7 +74,7 @@ ReactNative側では、`WebView`の`onMessage`イベントを使用して、Web�
   );
 ```
 
-このコードでは、`load`メッセージの場合はリワード広告の読み込み、`play`メッセージの場合は広告再生を行っています。アドフリくんのリワード広告実装の詳細は[動画リワード広告実装方法](https://github.com/glossom-dev/AdfurikunSDK-ReactNative/wiki/動画リワード広告実装方法)を参考にして下さい。
+このコードでは、`load`メッセージの場合は動画リワード広告の読み込み、`play`メッセージの場合は広告再生を行っています。アドフリくんの動画リワード広告実装の詳細は[動画リワード広告実装方法](https://github.com/glossom-dev/AdfurikunSDK-ReactNative/wiki/動画リワード広告実装方法)を参考にして下さい。
 
 # ReactNative→Web連携方法
 

@@ -19,7 +19,7 @@ setUserConsent(hasUserConsent: boolean)
  `true` | EU 圏内のユーザーが個人情報の使用に同意している
  `false` | EU 圏内のユーザーが個人情報の使用に同意していない
 
- ### GDPR に対応しているアドネットワー
+ ### GDPR に対応しているアドネットワーク
 
  |アドネットワーク|
  | :-: |
@@ -32,6 +32,12 @@ setUserConsent(hasUserConsent: boolean)
  |Pangle|
  |UnityAds|
  |Vungle|
+
+> [!NOTE]
+> アドフリくんSDK 4.5.0 以降、Pangle への反映は OS によって異なります。<br>
+> 4.5.0 で使用する Pangle SDK では、GDPR の同意状況を設定する API が提供されていないためです。
+> - Android: `hasUserConsent` の設定は、Pangle に反映されません。
+> - iOS: `hasUserConsent` の設定が、Pangle の「パーソナライズ広告への同意 (PAConsent)」として反映されます。
 
 
 ## COPPA関連の設定方法
