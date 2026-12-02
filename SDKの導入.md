@@ -1,7 +1,5 @@
 # SDKの導入について
 
-React Native環境のアドフリくんSDKを導入するには、アドフリくん Native SDKと React Native SDKの2つを導入する必要があります。<br>
-
 React Native 開発環境にアドフリくんSDKを導入するには、「Native SDK」と「React Native SDK」の2つを導入する必要があります。<br>
 
 Native SDK は iOS と Android それぞれに存在し、アドフリくんが提供する全ての機能が実装されています。<br>
